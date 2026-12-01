@@ -168,3 +168,74 @@ class Employee:
 
 obj1 = Employee(input("Emter Name: "), int(input("Enter Monthly Salary: ")))
 obj1.Yearly_salary()
+
+
+
+# question 13
+class Student:
+    def __init__(self, name, age=18):
+        self.name = name
+        self.age = age
+
+name1 = input().strip()
+name2 = input().strip()
+age2 = int(input().strip())
+
+s1 = Student(name1)
+s2 = Student(name2, age2)
+
+print(f"{s1.name}: {s1.age}")
+print(f"{s2.name}: {s2.age}")
+
+
+
+#  question 14
+class Rectangle:
+    def __init__(self,length,breadth):
+        self.length = length
+        self.breadth = breadth
+
+    def total(self):
+        print(f"Area: {self.length * self.breadth}\nPerimeter: {2 * (self.length + self.breadth)}")
+
+obj_1 = Rectangle(int(input("Enter Lenght: ")),int(input("Enter Breadth: ")))
+obj_1.total()
+
+
+
+# question 16
+class Student:
+    def __init__(self, name , school_name = "City School"):
+        self.naem = name
+        self.school_name = school_name
+
+obj1 = Student(input("Enter Name of first Student:  "))
+obj2 = Student(input("Enter Name of Second Student: "))
+new_name_school = input("Enter new name of school: ")
+
+print(obj1.school_name)
+print(obj2.school_name)
+
+obj1.school_name = new_name_school
+obj2.school_name = new_name_school
+
+print(obj1.school_name)
+print(obj2.school_name)
+
+
+
+# question 17
+class Ticket:
+    count = 0
+    def __init__(self,name):
+        self.name = name
+        Ticket.count += 1
+        self.Total_Tickets = Ticket.count
+
+a = Ticket(input())
+b = Ticket(input())
+c = Ticket(input())
+
+print(c.Total_Tickets)
+
+
